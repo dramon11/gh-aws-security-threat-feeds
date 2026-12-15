@@ -1,0 +1,2 @@
+http://185.234.72.15/iis_dropper.aspx
+https://nemes-iis-payload.net/gate.php
