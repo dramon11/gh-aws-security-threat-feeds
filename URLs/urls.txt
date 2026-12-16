@@ -1,3 +1,15 @@
+http://149.104.111.71/hit
+http://149.104.111.71/nw.exe
+http://149.104.111.71/x
+http://180.71.194.241:4999/s
 http://185.234.72.15/iis_dropper.aspx
+http://38.33.137.165:21053/Swagger/Define/ver2/v4.01/cloud/XLNZ7
+http://38.33.137.165:21053/Swagger/Display/ver2/v9.26/cloud/2A8GE
+http://38.33.137.165:30858/Wmdrb
+http://45.248.9.172:8518/image/tools/cve.exe
+http://45.86.68.64/1.ps1
+https://179.43.175.22.nip.io/dl/avkiller_2d.zip
+https://179.43.175.22.nip.io/dl/v8agent.exe
+https://filebin.net/nemesiis2026/
 https://nemes-iis-payload.net/gate.php
 https://update-secure-login.com/api/checkin?id=48392
