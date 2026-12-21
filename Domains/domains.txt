@@ -8,4 +8,3 @@ system.io
 td-pool-01.f1push-eino.workers.dev
 update-secure-login.com
 webhook.site
-workers.dev
